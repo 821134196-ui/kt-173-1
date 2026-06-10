@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+.journey-canvas-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+.journey-canvas-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+.journey-canvas-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+.stage-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.stage-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.emotion-dot {
+  transition: r 0.2s ease;
+}
+.emotion-dot:hover {
+  r: 8;
+}

@@ -1,0 +1,1 @@
+export { EmotionCurve } from './EmotionCurve';
